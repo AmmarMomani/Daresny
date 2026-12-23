@@ -1,0 +1,20 @@
+node_modules/
+dist/
+
+# Secrets
+*.env
+.env.*
+!.env.example
+!config.env.example
+
+# Generated invoices contain personal data
+backend/storage/
+
+# Original design drafts, not used by the app
+/images/
+
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.log

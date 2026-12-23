@@ -1,0 +1,38 @@
+{
+  "name": "daresny-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for Daresny, a platform for booking private online lessons",
+  "license": "MIT",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "demo": "node scripts/demo.js",
+    "seed": "node scripts/seed.js",
+    "create-admin": "node scripts/create-admin.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-async-handler": "^1.2.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "morgan": "^1.10.0",
+    "node-cron": "^4.1.0",
+    "nodemailer": "^11.1.0",
+    "pdfkit": "^0.17.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.1.0",
+    "supertest": "^7.0.0"
+  }
+}
